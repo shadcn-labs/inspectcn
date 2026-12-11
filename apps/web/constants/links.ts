@@ -14,6 +14,9 @@ export const LINK = {
   GITHUB: githubUrl,
   LICENSE: `${githubUrl}/blob/${GITHUB.branch}/LICENSE`,
   PORTFOLIO: "https://arham.cc",
+  SHADCN_WEEKLY: "https://shadcnweekly.com",
+  SHADCN_WEEKLY_LATEST_ISSUE: "https://www.shadcnweekly.com/issue/latest",
   SPONSOR: `https://github.com/sponsors/${GITHUB.user}`,
   X: "https://x.com/Arhamkhnz",
+  X_SHADCN_LABS: "https://x.com/shadcnlabs",
 } as const;
