@@ -18,6 +18,7 @@ const eventSchema = z.object({
     "open_command_menu",
     "click_edit_page",
     "keyboard_shortcut_navigate",
+    "subscribe_weekly",
   ]),
   properties: z
     .record(
